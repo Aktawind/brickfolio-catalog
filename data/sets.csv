@@ -1443,7 +1443,9 @@ set_num,name,year,theme_id,num_parts,img_url
 11389-1,Project Hail Mary,2026,721,830,https://cdn.rebrickable.com/media/sets/11389-1.jpg
 11390-1,Dragon Ball: Shenron & Goku,2026,721,1764,https://cdn.rebrickable.com/media/sets/11390-1.jpg
 1139-1,Motor-Mount Plate with Magnetic Couplers,1981,456,5,https://cdn.rebrickable.com/media/sets/1139-1.jpg
+11391-1,Clock Tower,2027,155,0,https://cdn.rebrickable.com/media/sets/11391-1.jpg
 11392-1,Dune: Shai-Hulud - Sandworm of Arrakis,2027,721,0,https://cdn.rebrickable.com/media/sets/11392-1.jpg
+11394-1,French Bulldog Puppy,2027,721,0,https://cdn.rebrickable.com/media/sets/11394-1.jpg
 1140-1,12V Light Bricks,1981,443,2,https://cdn.rebrickable.com/media/sets/1140-1.jpg
 114-1,Universal Building Set,1977,465,390,https://cdn.rebrickable.com/media/sets/114-1.jpg
 1141-1,Wheel Bricks with Small Red Train Wheels,1981,456,2,https://cdn.rebrickable.com/media/sets/1141-1.jpg
@@ -5664,6 +5666,7 @@ set_num,name,year,theme_id,num_parts,img_url
 31220-1,Claude Monet – Bridge over a Pond of Water Lilies,2026,709,3179,https://cdn.rebrickable.com/media/sets/31220-1.jpg
 3122-1,1-2-3 Marie,2001,668,27,https://cdn.rebrickable.com/media/sets/3122-1.jpg
 31221-1,Gustav Klimt – The Kiss,2026,709,4000,https://cdn.rebrickable.com/media/sets/31221-1.jpg
+31222-1,Vincent van Gogh – Almond Blossom,2027,709,0,https://cdn.rebrickable.com/media/sets/31222-1.jpg
 312-3,Tanker,1973,363,112,https://cdn.rebrickable.com/media/sets/312-3.jpg
 3123-1,Emma's Chill-Out Kitchen,2001,668,66,https://cdn.rebrickable.com/media/sets/3123-1.jpg
 312-4,Boats,1961,365,107,https://cdn.rebrickable.com/media/sets/312-4.jpg
@@ -6898,7 +6901,7 @@ set_num,name,year,theme_id,num_parts,img_url
 40176-1,Scarif Stormtrooper,2017,158,25,https://cdn.rebrickable.com/media/sets/40176-1.jpg
 40177-1,City Jungle Explorer Kit,2017,614,40,https://cdn.rebrickable.com/media/sets/40177-1.jpg
 40178-1,Iconic VIP Set,2017,408,205,https://cdn.rebrickable.com/media/sets/40178-1.jpg
-40179-1,Personalised Mosaic Portrait,2016,277,4502,https://cdn.rebrickable.com/media/sets/40179-1.jpg
+40179-1,Personalised Mosaic Portrait,2016,277,4702,https://cdn.rebrickable.com/media/sets/40179-1.jpg
 40180-1,Bricktober Theater,2014,157,164,https://cdn.rebrickable.com/media/sets/40180-1.jpg
 4018-1,Ship,2001,674,12,https://cdn.rebrickable.com/media/sets/4018-1.jpg
 40181-1,Bricktober Pizza Place,2014,157,139,https://cdn.rebrickable.com/media/sets/40181-1.jpg
@@ -7697,7 +7700,7 @@ set_num,name,year,theme_id,num_parts,img_url
 40901-1,Ministry Munchies & The Daily Prophet Stands,2026,246,150,https://cdn.rebrickable.com/media/sets/40901-1.jpg
 40902-1,Tribute to Leonardo da Vinci,2026,301,251,https://cdn.rebrickable.com/media/sets/40902-1.jpg
 40903-1,Mini Poinsettias,2026,769,232,https://cdn.rebrickable.com/media/sets/40903-1.jpg
-40904-1,Festive Gingerbread Lantern,2026,22,0,https://cdn.rebrickable.com/media/sets/40904-1.jpg
+40904-1,Festive Gingerbread Lantern,2026,22,126,https://cdn.rebrickable.com/media/sets/40904-1.jpg
 40905-1,Birthday Cupcake,2026,206,174,https://cdn.rebrickable.com/media/sets/40905-1.jpg
 40906-1,Restaurants of the World: Japan,2026,301,289,https://cdn.rebrickable.com/media/sets/40906-1.jpg
 40907-1,Restaurants of the World: Mexico,2026,301,326,https://cdn.rebrickable.com/media/sets/40907-1.jpg
@@ -7712,7 +7715,7 @@ set_num,name,year,theme_id,num_parts,img_url
 40915-1,Lion Dance,2026,779,480,https://cdn.rebrickable.com/media/sets/40915-1.jpg
 40916-1,Floral Picture Frame,2026,769,310,https://cdn.rebrickable.com/media/sets/40916-1.jpg
 40917-1,The Darksaber,2026,158,278,https://cdn.rebrickable.com/media/sets/40917-1.jpg
-40918-1,Winter Snow Globe,2026,227,228,https://cdn.rebrickable.com/media/sets/40918-1.jpg
+40918-1,Winter Snow Globe,2026,227,231,https://cdn.rebrickable.com/media/sets/40918-1.jpg
 40919-1,Gremlins Gizmo and Stripe Figures,2026,610,230,https://cdn.rebrickable.com/media/sets/40919-1.jpg
 40920-1,Bugs Bunny,2026,301,605,https://cdn.rebrickable.com/media/sets/40920-1.jpg
 4092-1,Storage Box Small,2014,740,0,https://cdn.rebrickable.com/media/sets/4092-1.jpg
@@ -9109,6 +9112,9 @@ set_num,name,year,theme_id,num_parts,img_url
 43033-1,2026 U.S. Soccer National Team Jersey,2026,787,167,https://cdn.rebrickable.com/media/sets/43033-1.jpg
 4304-1,Chopper Cop,1998,94,24,https://cdn.rebrickable.com/media/sets/4304-1.jpg
 4305-1,Xcyber,1997,144,36,https://cdn.rebrickable.com/media/sets/4305-1.jpg
+43057-1,F1 Race Week Calendar 2027,2027,787,0,https://cdn.rebrickable.com/media/sets/43057-1.jpg
+43058-1,Ferrari SF-26 F1 Car,2027,787,0,https://cdn.rebrickable.com/media/sets/43058-1.jpg
+43059-1,Cadillac MAC-26 F1 Car,2027,787,0,https://cdn.rebrickable.com/media/sets/43059-1.jpg
 4306-1,Rings,1980,668,15,https://cdn.rebrickable.com/media/sets/4306-1.jpg
 4307-1,Rings,1980,668,15,https://cdn.rebrickable.com/media/sets/4307-1.jpg
 4308-1,Racing Car,2004,112,28,https://cdn.rebrickable.com/media/sets/4308-1.jpg
@@ -15149,15 +15155,15 @@ set_num,name,year,theme_id,num_parts,img_url
 6051-1,Play with Letters,2011,504,75,https://cdn.rebrickable.com/media/sets/6051-1.jpg
 60511-1,Vintage Steam Train,2026,66,579,https://cdn.rebrickable.com/media/sets/60511-1.jpg
 60512-1,Mountain Bike Adventure Van,2026,64,260,https://cdn.rebrickable.com/media/sets/60512-1.jpg
-60513-1,Rides - The LEGO Van,2027,52,0,https://cdn.rebrickable.com/media/sets/60513-1.jpg
-60514-1,Rides - Garbage Recycling Truck,2027,52,0,https://cdn.rebrickable.com/media/sets/60514-1.jpg
-60515-1,Popcorn Tuk-Tuk,2027,52,0,https://cdn.rebrickable.com/media/sets/60515-1.jpg
-60516-1,Green Stunt Plane,2027,52,0,https://cdn.rebrickable.com/media/sets/60516-1.jpg
-60517-1,"Dump Truck, Bulldozer & Cement Mixer",2027,52,0,https://cdn.rebrickable.com/media/sets/60517-1.jpg
-60518-1,Off-Road Truck,2027,52,0,https://cdn.rebrickable.com/media/sets/60518-1.jpg
-60519-1,Ice Cream Truck,2027,52,0,https://cdn.rebrickable.com/media/sets/60519-1.jpg
+60513-1,Rides - The LEGO Van,2027,63,0,https://cdn.rebrickable.com/media/sets/60513-1.jpg
+60514-1,Rides - Garbage Recycling Truck,2027,63,0,https://cdn.rebrickable.com/media/sets/60514-1.jpg
+60515-1,Popcorn Tuk-Tuk,2027,63,0,https://cdn.rebrickable.com/media/sets/60515-1.jpg
+60516-1,Green Stunt Plane,2027,53,0,https://cdn.rebrickable.com/media/sets/60516-1.jpg
+60517-1,"Dump Truck, Bulldozer & Cement Mixer",2027,56,0,https://cdn.rebrickable.com/media/sets/60517-1.jpg
+60518-1,Off-Road Truck,2027,64,0,https://cdn.rebrickable.com/media/sets/60518-1.jpg
+60519-1,Ice Cream Truck,2027,63,0,https://cdn.rebrickable.com/media/sets/60519-1.jpg
 605-2,Taxi,1971,423,18,https://cdn.rebrickable.com/media/sets/605-2.jpg
-60520-1,Panda Tour Bus,2027,52,0,https://cdn.rebrickable.com/media/sets/60520-1.jpg
+60520-1,Panda Tour Bus,2027,63,0,https://cdn.rebrickable.com/media/sets/60520-1.jpg
 6052-1,My First Vehicle Set,2011,504,90,https://cdn.rebrickable.com/media/sets/6052-1.jpg
 60521-1,Race Car vs. Speed Boat,2027,52,0,https://cdn.rebrickable.com/media/sets/60521-1.jpg
 60526-1,F1 Alpine & Cadillac Race Cars,2027,52,0,https://cdn.rebrickable.com/media/sets/60526-1.jpg
@@ -15166,15 +15172,15 @@ set_num,name,year,theme_id,num_parts,img_url
 605-3,1:87 Fiat 1800,1965,368,1,https://cdn.rebrickable.com/media/sets/605-3.jpg
 60530-1,F1 Driver with Mercedes-AMG Race Car,2027,52,0,https://cdn.rebrickable.com/media/sets/60530-1.jpg
 6053-1,My First LEGO Town,2011,35,709,https://cdn.rebrickable.com/media/sets/6053-1.jpg
-60532-1,Police Car Chase,2027,52,0,https://cdn.rebrickable.com/media/sets/60532-1.jpg
-60533-1,Police Helicopter Prison Break,2027,52,0,https://cdn.rebrickable.com/media/sets/60533-1.jpg
-60534-1,Police Truck & Undercover Police Car,2027,52,0,https://cdn.rebrickable.com/media/sets/60534-1.jpg
+60532-1,Police Car Chase,2027,61,0,https://cdn.rebrickable.com/media/sets/60532-1.jpg
+60533-1,Police Helicopter Prison Break,2027,61,0,https://cdn.rebrickable.com/media/sets/60533-1.jpg
+60534-1,Police Truck & Undercover Police Car,2027,61,0,https://cdn.rebrickable.com/media/sets/60534-1.jpg
 60535-1,Modular Police Station with Police Car,2027,52,0,https://cdn.rebrickable.com/media/sets/60535-1.jpg
-60536-1,High Speed Electric Passenger Train,2027,52,0,https://cdn.rebrickable.com/media/sets/60536-1.jpg
-60539-1,Interstellar Space Shuttle,2027,52,0,https://cdn.rebrickable.com/media/sets/60539-1.jpg
+60536-1,High Speed Electric Passenger Train,2027,66,0,https://cdn.rebrickable.com/media/sets/60536-1.jpg
+60539-1,Interstellar Space Shuttle,2027,793,0,https://cdn.rebrickable.com/media/sets/60539-1.jpg
 605-4,Wheel Toy,1963,756,180,https://cdn.rebrickable.com/media/sets/605-4.jpg
 6054-1,Forestmen's Hideout,1988,194,202,https://cdn.rebrickable.com/media/sets/6054-1.jpg
-60541-1,"Fire, Police & Construction Parade Truck",2027,52,0,https://cdn.rebrickable.com/media/sets/60541-1.jpg
+60541-1,"Fire, Police & Construction Parade Truck",2027,63,0,https://cdn.rebrickable.com/media/sets/60541-1.jpg
 6055-1,Prisoner Convoy,1985,199,116,https://cdn.rebrickable.com/media/sets/6055-1.jpg
 6056-1,Dragon Wagon,1993,190,109,https://cdn.rebrickable.com/media/sets/6056-1.jpg
 6057-1,Sea Serpent,1992,188,128,https://cdn.rebrickable.com/media/sets/6057-1.jpg
@@ -15882,6 +15888,7 @@ set_num,name,year,theme_id,num_parts,img_url
 6489-1,Seaside Holiday Cottage,1997,90,88,https://cdn.rebrickable.com/media/sets/6489-1.jpg
 6490-1,Amazon Crossing,1997,89,119,https://cdn.rebrickable.com/media/sets/6490-1.jpg
 6490363-1,By The Fireplace,2023,227,148,https://cdn.rebrickable.com/media/sets/6490363-1.jpg
+6490364-1,Together We Can,2023,599,2,https://cdn.rebrickable.com/media/sets/6490364-1.jpg
 649-1,Low-Loader with Excavator,1972,416,36,https://cdn.rebrickable.com/media/sets/649-1.jpg
 6491087-1,Dreamzzz: Discover the World of Your Wildest Dreams,2023,759,0,https://cdn.rebrickable.com/media/sets/6491087-1.jpg
 6491-1,Rocket Racer,1996,464,58,https://cdn.rebrickable.com/media/sets/6491-1.jpg
@@ -16015,6 +16022,8 @@ set_num,name,year,theme_id,num_parts,img_url
 6532683-1,Progress Flag,2024,408,65,https://cdn.rebrickable.com/media/sets/6532683-1.jpg
 6532688-1,Cataclaws,2024,227,54,https://cdn.rebrickable.com/media/sets/6532688-1.jpg
 6532689-1,Micro Train,2024,157,36,https://cdn.rebrickable.com/media/sets/6532689-1.jpg
+6532690-1,Reindeer,2024,598,24,https://cdn.rebrickable.com/media/sets/6532690-1.jpg
+6532691-1,Gingerbread House,2024,598,35,https://cdn.rebrickable.com/media/sets/6532691-1.jpg
 6532695-1,Tree,2024,752,50,https://cdn.rebrickable.com/media/sets/6532695-1.jpg
 6533-1,Police 4x4,1992,67,62,https://cdn.rebrickable.com/media/sets/6533-1.jpg
 65340-1,Dumper and Front End Loader Co-Pack (contains 8451 and 8453),2004,1,0,https://cdn.rebrickable.com/media/sets/65340-1.jpg
@@ -16250,6 +16259,7 @@ set_num,name,year,theme_id,num_parts,img_url
 6585-1,Hang-Glider,1998,87,19,https://cdn.rebrickable.com/media/sets/6585-1.jpg
 65851-1,Knights Kingdom II Co-Pack,2005,198,0,https://cdn.rebrickable.com/media/sets/65851-1.jpg
 6586-1,Polar Scout,2000,51,56,https://cdn.rebrickable.com/media/sets/6586-1.jpg
+6586965-1,Play Day 2025 - Duck Marionette,2025,599,89,https://cdn.rebrickable.com/media/sets/6586965-1.jpg
 6586973-1,I [Heart] LEGO Store Kraków Tile,2025,408,1,https://cdn.rebrickable.com/media/sets/6586973-1.jpg
 6586975-1,Riyadh Grand Opening,2025,408,158,https://cdn.rebrickable.com/media/sets/6586975-1.jpg
 6586987-1,Kraków Grand Opening,2025,408,158,https://cdn.rebrickable.com/media/sets/6586987-1.jpg
@@ -16322,7 +16332,7 @@ set_num,name,year,theme_id,num_parts,img_url
 6608666-1,Giraffe Playtime,2025,157,108,https://cdn.rebrickable.com/media/sets/6608666-1.jpg
 6609-1,Race Car,1980,67,17,https://cdn.rebrickable.com/media/sets/6609-1.jpg
 6610-1,Shell Petrol Pumps,1981,67,29,https://cdn.rebrickable.com/media/sets/6610-1.jpg
-6610129-1,Penguin Holiday,2025,227,0,https://cdn.rebrickable.com/media/sets/6610129-1.jpg
+6610129-1,Penguin Holiday,2025,227,25,https://cdn.rebrickable.com/media/sets/6610129-1.jpg
 6610131-1,Toy Soldier,2025,227,22,https://cdn.rebrickable.com/media/sets/6610131-1.jpg
 6610158-1,Ornament Note,2025,227,0,https://cdn.rebrickable.com/media/sets/6610158-1.jpg
 66106-1,Duplo Value Pack,2006,650,0,https://cdn.rebrickable.com/media/sets/66106-1.jpg
@@ -16905,12 +16915,14 @@ set_num,name,year,theme_id,num_parts,img_url
 66796-1,F1 Collectible Race Car Series 1 - 6 Pack,2025,774,0,https://cdn.rebrickable.com/media/sets/66796-1.jpg
 66797-1,Spider-Man Across the Spider-Verse - 6 Pack,2025,784,0,https://cdn.rebrickable.com/media/sets/66797-1.jpg
 6679712-1,Licencja Na Zabawę,2026,501,0,https://cdn.rebrickable.com/media/sets/6679712-1.jpg
+6679942-1,Santa,2026,598,29,https://cdn.rebrickable.com/media/sets/6679942-1.jpg
 6680-1,Ambulance,1981,67,63,https://cdn.rebrickable.com/media/sets/6680-1.jpg
 66801-1,Springtime Animal Play Pack,2025,22,0,https://cdn.rebrickable.com/media/sets/66801-1.jpg
 66802-1,Ultimate Formula 1 Collector's Pack,2025,601,1,https://cdn.rebrickable.com/media/sets/66802-1.jpg
 66803-1,Built For Speed Gift Set,2025,52,0,https://cdn.rebrickable.com/media/sets/66803-1.jpg
 66804-1,Star Wars: The Clone Wars & The Mandalorian Gift Set,2025,158,0,https://cdn.rebrickable.com/media/sets/66804-1.jpg
 6680477-1,Soap Box Racer,2026,598,38,https://cdn.rebrickable.com/media/sets/6680477-1.jpg
+6680479-1,Dreidal,2026,598,44,https://cdn.rebrickable.com/media/sets/6680479-1.jpg
 6680480-1,Jolly Roger Mosaic,2026,775,52,https://cdn.rebrickable.com/media/sets/6680480-1.jpg
 6680481-1,Baroque Works Mosaic,2026,775,89,https://cdn.rebrickable.com/media/sets/6680481-1.jpg
 66805-1,World Explorer Gift Set,2025,577,0,https://cdn.rebrickable.com/media/sets/66805-1.jpg
@@ -16939,6 +16951,7 @@ set_num,name,year,theme_id,num_parts,img_url
 66834-1,Friendship Celebration Gift Set,2026,494,0,https://cdn.rebrickable.com/media/sets/66834-1.jpg
 6684-1,Police Patrol Squad,1984,67,81,https://cdn.rebrickable.com/media/sets/6684-1.jpg
 6685-1,Fire Copter 1,1982,67,99,https://cdn.rebrickable.com/media/sets/6685-1.jpg
+6685803-1,Ugly Sweater,2026,598,70,https://cdn.rebrickable.com/media/sets/6685803-1.jpg
 6686-1,Backhoe,1984,67,89,https://cdn.rebrickable.com/media/sets/6686-1.jpg
 6686868-1,Class Schedule,2026,739,0,https://cdn.rebrickable.com/media/sets/6686868-1.jpg
 6687-1,Turbo Prop I,1987,67,78,https://cdn.rebrickable.com/media/sets/6687-1.jpg
@@ -17450,6 +17463,7 @@ set_num,name,year,theme_id,num_parts,img_url
 702353-1,Minecraft Trading Cards Series 1 - Eco-Blister (German Version),2024,501,1,https://cdn.rebrickable.com/media/sets/702353-1.jpg
 702353-2,Minecraft Trading Cards Series 1 - Eco-Blister (Polish Version),2024,501,0,https://cdn.rebrickable.com/media/sets/702353-2.jpg
 702414-1,Star Wars Trading Card Collection; Jubiläums-Edition - Random Pack,2024,501,0,https://cdn.rebrickable.com/media/sets/702414-1.jpg
+702421PL-1,Ninjago Trading Card Game Series 9: Dragons Rising - Booster Pack [Polish],2024,501,0,https://cdn.rebrickable.com/media/sets/702421pl-1.jpg
 702450-1,Harry Potter Stickers and Cards Series 2 - Sealed Box,2024,501,0,https://cdn.rebrickable.com/media/sets/702450-1.jpg
 702451-1,Harry Potter: Starter Pack Series 2 (German Version),2024,501,1,https://cdn.rebrickable.com/media/sets/702451-1.jpg
 702452-1,Harry Potter Stickers and Cards Series 2 - Multi-Pack (German Version),2024,501,1,https://cdn.rebrickable.com/media/sets/702452-1.jpg
@@ -25073,6 +25087,9 @@ set_num,name,year,theme_id,num_parts,img_url
 9780241838570-1,City: Game On: Penguin Peril,2027,759,0,https://cdn.rebrickable.com/media/sets/9780241838570-1.jpg
 9780241845875-1,DK Super Readers Level 2: DC Comics Super Heroes: Batman: Batman Saves the Day,2027,759,0,https://cdn.rebrickable.com/media/sets/9780241845875-1.jpg
 9780241845882-1,DK Super Readers Level 2: City: Speed Quest,2027,759,0,https://cdn.rebrickable.com/media/sets/9780241845882-1.jpg
+9780241845899-1,Would You Rather? Christmas,2027,757,0,https://cdn.rebrickable.com/media/sets/9780241845899-1.jpg
+9780241845943-1,Disney: Frozen: Playscenes,2027,761,0,https://cdn.rebrickable.com/media/sets/9780241845943-1.jpg
+9780241846001-1,Disney Visual Dictionary,2027,758,0,https://cdn.rebrickable.com/media/sets/9780241846001-1.jpg
 9780307465597-1,Indiana Jones 2: The Adventure Continues: Prima's Official Game Guide,2009,758,0,https://cdn.rebrickable.com/media/sets/9780307465597-1.jpg
 9780307469137-1,Star Wars 3: The Clone Wars: Prima's Official Game Guide,2011,758,0,https://cdn.rebrickable.com/media/sets/9780307469137-1.jpg
 9780307891259-1,Pirates of the Caribbean: Prima's Offical Game Guide,2011,758,0,https://cdn.rebrickable.com/media/sets/9780307891259-1.jpg
@@ -25805,7 +25822,9 @@ set_num,name,year,theme_id,num_parts,img_url
 9781837252800-1,Tiny Robots: Construction,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252800-1.jpg
 9781837252817-1,Tiny Robots: Rescue,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252817-1.jpg
 9781837252824-1,Minecraft: Fun to Colour,2027,760,0,https://cdn.rebrickable.com/media/sets/9781837252824-1.jpg
+9781837252831-1,City: Where's My Popcorn? A Search and Find Adventure,2027,761,0,https://cdn.rebrickable.com/media/sets/9781837252831-1.jpg
 9781837252855-1,Star Wars: Celebrate the Galaxy: 50 Years of Star Wars History Reimagined in LEGO Form,2027,758,0,https://cdn.rebrickable.com/media/sets/9781837252855-1.jpg
+9781837252930-1,5-Minute Cute Builds,2027,757,0,https://cdn.rebrickable.com/media/sets/9781837252930-1.jpg
 9781838526771-1,Star Wars: Official Annual 2020,2019,761,5,https://cdn.rebrickable.com/media/sets/9781838526771-1.jpg
 9781838526788-1,Disney Princess: Official Annual 2020,2019,760,0,https://cdn.rebrickable.com/media/sets/9781838526788-1.jpg
 9781862086999-1,Castle Mystery: An Interactive Puzzle Storybook,1998,759,0,https://cdn.rebrickable.com/media/sets/9781862086999-1.jpg
@@ -25994,10 +26013,11 @@ set_num,name,year,theme_id,num_parts,img_url
 9788325348137-1,ReCreate Activity Cards: Spring,2026,741,0,https://cdn.rebrickable.com/media/sets/9788325348137-1.jpg
 9788325348304-1,ReCreate Activity Cards: Vehicles,2026,741,0,https://cdn.rebrickable.com/media/sets/9788325348304-1.jpg
 9788325348311-1,Ninjago: Dragons Rising: ReCreate Activity Cards: Ninja in Action,2026,741,0,https://cdn.rebrickable.com/media/sets/9788325348311-1.jpg
-9788325348380-1,Ninjago: Dragons Rising: Time to Play,2025,761,16,https://cdn.rebrickable.com/media/sets/9788325348380-1.jpg
+9788325348380-1,Ninjago: Dragons Rising: Time to Play,2025,761,8,https://cdn.rebrickable.com/media/sets/9788325348380-1.jpg
 9788325348397-1,Harry Potter: Time to Play!,2025,761,8,https://cdn.rebrickable.com/media/sets/9788325348397-1.jpg
-9788325348403-1,DC Comics Super Heroes: Time to Play,2025,761,5,https://cdn.rebrickable.com/media/sets/9788325348403-1.jpg
+9788325348403-1,DC Comics Super Heroes: Time to Play,2025,761,9,https://cdn.rebrickable.com/media/sets/9788325348403-1.jpg
 9788325348410-1,Friends: Time to Play,2025,761,6,https://cdn.rebrickable.com/media/sets/9788325348410-1.jpg
+9788325348427-1,Jurassic World: Time to Play,2025,761,8,https://cdn.rebrickable.com/media/sets/9788325348427-1.jpg
 9788325348434-1,DREAMZzz: Time to Play,2025,761,11,https://cdn.rebrickable.com/media/sets/9788325348434-1.jpg
 9788325348441-1,City: Time to Play,2025,761,6,https://cdn.rebrickable.com/media/sets/9788325348441-1.jpg
 9788325349042-1,Falcon: Droga do Kapitana Ameryki,2026,761,32,https://cdn.rebrickable.com/media/sets/9788325349042-1.jpg
@@ -26380,6 +26400,7 @@ BP0462700-1,Neon Bricks Hearts Backpack,2024,777,0,https://cdn.rebrickable.com/m
 BRAINTREE-1,"LEGO Store Grand Opening Exclusive Commemorative Set, South Shore Plaza, Braintree, MA",2008,408,58,https://cdn.rebrickable.com/media/sets/braintree-1.jpg
 BRANDENBURGTOR-1,Brandenburg Tor,2024,408,34,https://cdn.rebrickable.com/media/sets/brandenburgtor-1.jpg
 BRICKCON-1,Pokéball,2026,598,14,https://cdn.rebrickable.com/media/sets/brickcon-1.jpg
+BRICKCON-2,Premier Ball,2026,598,14,https://cdn.rebrickable.com/media/sets/brickcon-2.jpg
 BRICKSWORLD3-1,Ice Hockey - Resorts World Sentosa Grand Opening,2021,408,147,https://cdn.rebrickable.com/media/sets/bricksworld3-1.jpg
 Bricktober-1,Toys 'R' Us Bricktober Promotional Brick Set,2009,157,6,https://cdn.rebrickable.com/media/sets/bricktober-1.jpg
 BUCKET-3,Friends Cinch Bucket,2020,740,0,https://cdn.rebrickable.com/media/sets/bucket-3.jpg
@@ -26393,7 +26414,7 @@ Build-a-Mini-2022,2022 Build-A-Minifigure Station Exclusive Parts,2022,746,76,ht
 Build-a-Mini-2023,2023 Build-A-Minifigure Station Exclusive Parts,2023,746,43,https://cdn.rebrickable.com/media/sets/build-a-mini-2023.jpg
 Build-a-Mini-2024,2024 Build-A-Minifigure Station Exclusive Parts,2024,746,52,https://cdn.rebrickable.com/media/sets/build-a-mini-2024.jpg
 Build-a-Mini-2025,2025 Build-A-Minifigure Station Exclusive Parts,2025,746,81,https://cdn.rebrickable.com/media/sets/build-a-mini-2025.jpg
-Build-a-Mini-2026,2026 Build-A-Minifigure Station Exclusive Parts,2026,746,98,https://cdn.rebrickable.com/media/sets/build-a-mini-2026.jpg
+Build-a-Mini-2026,2026 Build-A-Minifigure Station Exclusive Parts,2026,746,118,https://cdn.rebrickable.com/media/sets/build-a-mini-2026.jpg
 Build-a-Mini-2027,2027 Build-A-Minifigure Station Exclusive Parts,2027,746,0,https://cdn.rebrickable.com/media/sets/build-a-mini-2027.jpg
 BULL-1,Bull,2019,408,64,https://cdn.rebrickable.com/media/sets/bull-1.jpg
 BUNNY-1,Bunny,2019,229,32,https://cdn.rebrickable.com/media/sets/bunny-1.jpg
@@ -26531,7 +26552,7 @@ COWS6-1,Singapore: Display Base,2017,619,257,https://cdn.rebrickable.com/media/s
 COWT2-1,Chihkan Tower,2017,619,160,https://cdn.rebrickable.com/media/sets/cowt2-1.jpg
 COWT4-1,Taichung Station,2017,619,159,https://cdn.rebrickable.com/media/sets/cowt4-1.jpg
 CREATOR-1,Database Set for 4562-1 - Creator Box,2004,746,168,https://cdn.rebrickable.com/media/sets/creator-1.jpg
-CREATORSTICKER-1,Creator 3-in-1 Sticker Sheet,2006,736,0,https://cdn.rebrickable.com/media/sets/creatorsticker-1.jpg
+CREATORSTICKER-1,Creator 3-in-1 Sticker Sheet,2006,739,0,https://cdn.rebrickable.com/media/sets/creatorsticker-1.jpg
 CUPOSTER-1,City Undercover Poster,2017,736,0,https://cdn.rebrickable.com/media/sets/cuposter-1.jpg
 D100340-1,LogIT Sensor Adapter,2010,259,1,https://cdn.rebrickable.com/media/sets/d100340-1.jpg
 DACHSHUND-1,Dachshund,2018,598,104,https://cdn.rebrickable.com/media/sets/dachshund-1.jpg
@@ -26911,7 +26932,6 @@ G57948-1,adidas FortaRun X EL J x LEGO (Bright Cyan Bricks) - Kids' Shoes,2021,7
 G58802-1,adidas FortaRun x LEGO (DOTS - White) - Infant Shoes,2021,799,0,https://cdn.rebrickable.com/media/sets/g58802-1.jpg
 G58804-1,adidas FortaRun Little Kid x LEGO (DOTS - White) - Kids' Shoes,2021,799,0,https://cdn.rebrickable.com/media/sets/g58804-1.jpg
 GAC0460757-1,Space Explorers Wanted Wallet,2025,501,0,https://cdn.rebrickable.com/media/sets/gac0460757-1.jpg
-GAME-1,90 Years of Play Card Game,2023,741,0,https://cdn.rebrickable.com/media/sets/game-1.jpg
 GANYMEDE-1,Ganymede,2019,669,38,https://cdn.rebrickable.com/media/sets/ganymede-1.jpg
 GANYMEDE-2,Ganymede,2019,669,39,https://cdn.rebrickable.com/media/sets/ganymede-2.jpg
 GARDENCITY-1,"LEGO Store Grand Opening Exclusive Set, Roosevelt Field Mall, Garden City, NY",2010,408,88,https://cdn.rebrickable.com/media/sets/gardencity-1.jpg
@@ -28397,6 +28417,7 @@ PETORNAMENT-1,Happy Holiday Pet Ornament,2020,227,44,https://cdn.rebrickable.com
 PETSHOW-1,Pet Show,2026,598,63,https://cdn.rebrickable.com/media/sets/petshow-1.jpg
 PETTRUCK-1,Pet Truck,2022,301,52,https://cdn.rebrickable.com/media/sets/pettruck-1.jpg
 PFDI8GLEGOGE-1,Brick USB Flash Drive - 8GB,2015,739,2,https://cdn.rebrickable.com/media/sets/pfdi8glegoge-1.jpg
+PHARRELL-1,Piece by Piece Poster,2024,736,0,https://cdn.rebrickable.com/media/sets/pharrell-1.jpg
 PHONECASE-1,The LEGO Ninjago Movie Dual Protection Case - iPhone 6/6S,2017,501,0,https://cdn.rebrickable.com/media/sets/phonecase-1.jpg
 Pick-a-Brick-1,Pre-2021 Pick-a-Brick and Bricks & Pieces Parts,2019,746,10,https://cdn.rebrickable.com/media/sets/pick-a-brick-1.jpg
 Pick-a-Brick-2022,2022 Pick-a-Brick and Bricks & Pieces Parts,2022,746,9,https://cdn.rebrickable.com/media/sets/pick-a-brick-2022.jpg
@@ -28651,6 +28672,7 @@ THROW-5,DUPLO Land Plush Throw,2020,733,0,https://cdn.rebrickable.com/media/sets
 THROW-6,Systar Sisterhood Plush Throw,2020,733,0,https://cdn.rebrickable.com/media/sets/throw-6.jpg
 TICKET-1,Star Wars Episode III - Revenge of the Sith Movie Premiere Ticket,2005,158,1,https://cdn.rebrickable.com/media/sets/ticket-1.jpg
 TIEFIGHTER-1,TIE Fighter,2014,158,12,https://cdn.rebrickable.com/media/sets/tiefighter-1.jpg
+TIMELEGO021EN-1,90 Years of Play Card Game,2023,741,0,https://cdn.rebrickable.com/media/sets/timelego021en-1.jpg
 TIN6402-1,Harry Potter: Gift Set Box,2020,761,10,https://cdn.rebrickable.com/media/sets/tin6402-1.jpg
 TKTOUR-1,Tour De France Collection,2000,458,0,https://cdn.rebrickable.com/media/sets/tktour-1.jpg
 TLBM-1,The LEGO Batman Movie (DVD),2017,730,0,https://cdn.rebrickable.com/media/sets/tlbm-1.jpg
@@ -28765,7 +28787,6 @@ TUMBLER-7,The Lego Movie Tumbler - Wyldstyle,2014,733,0,https://cdn.rebrickable.
 TUMBLER-8,The Lego Movie Tumbler - Good Cop/Bad Cop,2014,733,0,https://cdn.rebrickable.com/media/sets/tumbler-8.jpg
 TUMBLER-9,Lanyard with Tumbler - Young Boy,2025,733,0,https://cdn.rebrickable.com/media/sets/tumbler-9.jpg
 TYRANNOSAURUS-1,Tyrannosaurus,2018,602,41,https://cdn.rebrickable.com/media/sets/tyrannosaurus-1.jpg
-UGLYSWEATER-1,Ugly Sweater,2026,598,70,https://cdn.rebrickable.com/media/sets/uglysweater-1.jpg
 UKDUPLOPATENT-1,UK Patent LEGO DUPLO Brick 1968 Art Print,2019,683,0,https://cdn.rebrickable.com/media/sets/ukduplopatent-1.jpg
 UMBRELLA-1,Umbrella,2020,501,0,https://cdn.rebrickable.com/media/sets/umbrella-1.jpg
 UMBRELLA-2,Kids LEGOLAND Dragon Umbrella,2020,501,0,https://cdn.rebrickable.com/media/sets/umbrella-2.jpg
